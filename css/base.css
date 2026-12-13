@@ -44,7 +44,7 @@ a {
     width: 100%;
     max-width: 740px;
     margin: 0 auto;
-    padding: 0 1.5rem;
+    padding-inline: 1.5rem;
 }
 
 /* Header */
@@ -168,28 +168,6 @@ main {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 1rem;
-}
-
-.project-placeholder {
-    grid-column: 1 / -1;
-    padding: 2rem 1.5rem;
-    border: 1px dashed var(--border);
-    border-radius: 10px;
-    background-color: rgba(22, 27, 34, 0.45);
-}
-
-.project-placeholder-title {
-    margin: 0 0 0.35rem;
-    font-family: var(--font-mono);
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--text);
-}
-
-.project-placeholder-text {
-    margin: 0;
-    font-size: 0.95rem;
-    color: var(--text-muted);
 }
 
 .project-card {
